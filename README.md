@@ -1,6 +1,6 @@
 # yomitha
 
-\<sub>also known as y0my0m\</sub>
+*also known as y0my0m*
 
 **Just a curious human messing around with computers.**
 
@@ -26,50 +26,40 @@ breaking things and fixing them
 - 🐧 Arch Linux user (btw)
 - 🍎 macOS enjoyer
 - 💻 Interested in software development and technology
-- 🧪 I like experimenting, tinkering, and learning by doing
+- 🧪 Experimenting, tinkering, and learning by doing
 - 🎮 Gaming, creating content, and hanging around online
-- 🚀 Currently exploring what's possible with code
+- 🚀 Always exploring what's possible with code
 
 ### `~/toolkit`
 
 **Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=js,ts,html,python](https://skillicons.dev/icons?i=js,ts,html,python)" />
-\</p>
+![JavaScript](https://skillicons.dev/icons?i=js) ![TypeScript](https://skillicons.dev/icons?i=ts) ![HTML](https://skillicons.dev/icons?i=html) ![Python](https://skillicons.dev/icons?i=python)
 
 **Environment & Tools**
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=arch,apple,git,github,vscode](https://skillicons.dev/icons?i=arch,apple,git,github,vscode)" /> \</p>
+![Arch Linux](https://skillicons.dev/icons?i=arch) ![Apple](https://skillicons.dev/icons?i=apple) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VS Code](https://skillicons.dev/icons?i=vscode)
 
 ### `~/github`
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=y0my0m&show_icons=true&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api?username=y0my0m\&show_icons=true\&hide_border=true\&theme=github_dark)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=y0my0m&layout=compact&hide_border=true&theme=github_dark](https://github-readme-stats.vercel.app/api/top-langs/?username=y0my0m\&layout=compact\&hide_border=true\&theme=github_dark)" height="165"/> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=y0my0m&show_icons=true&hide_border=true&theme=github_dark)
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/y0my0m/y0my0m/pacman-output/pacman-contribution-graph-dark.svg?game=pacman](https://raw.githubusercontent.com/y0my0m/y0my0m/pacman-output/pacman-contribution-graph-dark.svg?game=pacman)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=y0my0m&layout=compact&hide_border=true&theme=github_dark)
+
+![Pac-Man Contribution Graph](https://raw.githubusercontent.com/y0my0m/y0my0m/pacman-output/pacman-contribution-graph-dark.svg?game=pacman)
 
 ### `~/elsewhere`
 
-\<p>
-&#x20; \<a href="[https://www.youtube.com/@YomThePro](https://www.youtube.com/@YomThePro)">
-&#x20;   \<img src="[https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white](https://img.shields.io/badge/YouTube-FF0000?style=flat-square\&logo=youtube\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://discord.com/invite/UBuA96ewe3](https://discord.com/invite/UBuA96ewe3)">
-&#x20;   \<img src="[https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white](https://img.shields.io/badge/Discord-5865F2?style=flat-square\&logo=discord\&logoColor=white)"/>
-&#x20; \</a>
-&#x20; \<a href="[https://www.twitch.tv/yom_thepro](https://www.twitch.tv/yom_thepro)">
-&#x20;   \<img src="[https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white](https://img.shields.io/badge/Twitch-9146FF?style=flat-square\&logo=twitch\&logoColor=white)"/>
-&#x20; \</a>
-\</p>
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@YomThePro)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/invite/UBuA96ewe3)
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white)](https://www.twitch.tv/yom_thepro)
 
 ### `~/now-playing`
 
-\<a href="[https://open.spotify.com/user/3137uxbode4k6aizpwmn6ylhuj3q](https://open.spotify.com/user/3137uxbode4k6aizpwmn6ylhuj3q)">
-&#x20; \<img src="[https://spotify-recently-played-readme.vercel.app/api?user=3137uxbode4k6aizpwmn6ylhuj3q&count=3&unique=true](https://spotify-recently-played-readme.vercel.app/api?user=3137uxbode4k6aizpwmn6ylhuj3q\&count=3\&unique=true)"/>
-\</a>
+[![Spotify](https://spotify-recently-played-readme.vercel.app/api?user=3137uxbode4k6aizpwmn6ylhuj3q&count=3&unique=true)](https://open.spotify.com/user/3137uxbode4k6aizpwmn6ylhuj3q)
 
 ---
 
-\<p align="center">
-&#x20; \<sub>Made with curiosity, caffeine, and probably a broken Linux configuration.\</sub>
-\</p>
+<p align="center">
+  <sub>Made with curiosity, caffeine, and probably a broken Linux configuration.</sub>
+</p>
